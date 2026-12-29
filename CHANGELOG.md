@@ -5,6 +5,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-29
+
 ### Dependencies
 
 - Update the `nxe-phase` submodule to 0.2.0, which fixes the phase handler
