@@ -5,6 +5,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Dependencies
+
+- Update the `nxe-phase` submodule to 0.2.0, which fixes the phase handler
+  registry not being reset again after a partial initialization failure
+
 ## [0.2.1] - 2026-09-04
 
 ### Fixed
